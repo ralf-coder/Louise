@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>A letter for you</title>
+<meta name="claude:search" content="A personal digital letter. Tap a beating heart and the page turns pink while a letter card slides up, with the heart settling at its foot.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--start:#fff;--bg:#ea80b0;--card:#eee;--ink:#333;--hint:#e8759f;--blank:#f8cfe0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--start:#1c1418;--bg:#8c3b63;--card:#2b2529;--ink:#f1e9ec;--hint:#f29abc;--blank:#70334f}}
+:root[data-theme="dark"]{color-scheme:dark;--start:#1c1418;--bg:#8c3b63;--card:#2b2529;--ink:#f1e9ec;--hint:#f29abc;--blank:#70334f}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+html{background:var(--start);transition:background 1.5s}
+html.open{background:var(--bg);height:auto}
+body{color:var(--ink);font:500 .95rem/1.7 Quicksand,sans-serif;overflow-x:hidden}
+.open body{height:auto}
+#start{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem}
+#start p{color:var(--hint);margin:0;font-size:1.1rem}
+.open #start{display:none}
+#heart{background:none;border:0;padding:.5rem;cursor:pointer;line-height:0}
+#heart svg{width:52px;fill:#e8001c;animation:beat 2s ease-in-out infinite}
+#heart:focus-visible{outline:2px solid var(--ink);border-radius:8px}
+@keyframes beat{50%{transform:scale(1.18)}}
+#card{display:none;position:relative;width:min(34rem,90vw);margin:3rem auto 4rem;background:var(--card);padding:2rem clamp(1.25rem,6vw,2.5rem) 3rem;box-shadow:0 8px 30px #0003}
+.open #card{display:block;animation:up 2s ease both}
+@keyframes up{from{transform:translateY(100vh)}}
+h1{font:400 clamp(1.6rem,7vw,2.2rem)/1.3 Cinzel,serif;margin:0 0 1rem;text-transform:uppercase}
+#card p{margin:0 0 1.2rem;text-indent:0;text-align:justify;hyphens:auto}
+#card p.sign{text-indent:0;font-weight:700;margin:2rem 0 0;text-align:left}
+#card #heart{position:absolute;left:50%;bottom:0;translate:-50% 50%}
+.blank{background:var(--blank);border-bottom:2px dashed var(--hint)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#card p{text-align:left}
+#card p.liked{margin-bottom:.4rem}
+#skip{display:none;position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));font:500 .8rem Quicksand,sans-serif;background:var(--card);color:var(--ink);border:0;border-radius:99px;padding:.5rem 1rem;box-shadow:0 2px 8px #0003;cursor:pointer}
+.open #skip{display:block}
+</style>
+</head>
+<body>
+<div id="start">
+  <p>Click the heart!</p>
+  <button id="heart" aria-label="Open or close the letter"><svg viewBox="0 0 24 22"><path d="M12 22C5 16 0 11.500 0 6.500 0 2.800 2.800 0 6.400 0c2.300 0 4.400 1.200 5.600 3.100C13.200 1.200 15.300 0 17.600 0 21.200 0 24 2.800 24 6.500 24 11.500 19 16 12 22Z"/></svg></button>
+</div>
+<main id="card"></main>
+<button id="skip">Show the whole letter</button>
+<script type="text/plain" id="text">I've really liked you for a while now, and if you're reading this, I guess this might be the last time I'll get to admire you from afar, at least in the same way I have been doing these past few weeks. I wanted to tell you this now because this will probably be the last time I'll get to see you this year, and honestly, I don't know when or how things will be different when another year comes around. Maybe I'll still get to see you occasionally, maybe not as often, or maybe things will just naturally take a different turn. Either way, I wanted to take this opportunity to finally be honest about what I've been feeling.
+
+I guess part of the reason why I'm writing this is that I want to finally get these feelings off my chest. I've spent quite some time keeping them to myself, admiring you quietly from a distance, and I think it's about time I found the courage to actually tell you. Maybe this letter will be my way of slowly moving forward, knowing that at least once in my life, I had the courage to say what I genuinely felt instead of simply keeping everything to myself. It's not that I regret admiring you, nor is it something I want to forget immediately. I just think that sometimes, letting someone know how you feel is also a way of finally giving yourself the chance to move forward.
+
+And if you're wondering why I'm telling you all of this through a website, well, I actually made this little space specifically for you. I wanted to find a way to express everything I've been keeping to myself, and somehow, creating something like this felt like a good way to do it. I guess I wanted this confession to be a little different, something I could put a bit of effort and creativity into rather than simply sending you a random message. Every word here is something I've genuinely wanted to tell you, and I hope this little website helps convey the feelings I've struggled to put into words for quite some time. So, yes, this entire thing was made with you in mind. I hope you appreciate it, even just a little.
+
+I know we haven't really talked that much, aside from some quick chit-chats whenever we get the chance to see each other, so I guess receiving something like this from me might come as a surprise. You might even be wondering how I managed to develop these feelings for you. But long story short, this might have been a case of love at first sight. Well, not necessarily, but I guess it all started during our team building. I remember taking a glance at you that day, and honestly, I found you attractive right away. Aside from the aura you gave off, there was just something about your appearance and the way you carried yourself that caught my attention. I guess you could say I was physically attracted to you at first, but as time went by, that initial attraction gradually turned into something more. The more I got to see you, the more I found myself admiring not just how you looked, but also the kind of person you were. And I suppose that's where everything started.
+
+I liked your confidence.
+
+I liked your personality.
+
+I liked the way you care about other people.
+
+I liked the way you articulate your thoughts.
+
+I liked the way you express yourself.
+
+I liked how knowledgeable and well-informed you are about almost everything.
+
+I liked your sense of humor and how effortlessly funny you can be.
+
+I liked your energy, the way you carry yourself, and how you somehow make your presence noticeable.
+
+I liked your style and the way you present yourself in general.
+
+I liked your laugh, because there's just something about hearing it that makes me smile, too.
+
+I liked your eyes, especially the little spark they give me whenever our eyes meet. I don't know how to explain it, but there's just something about them that catches my attention every single time.
+
+And most importantly, I like your smile. I don't think you realize how much I love seeing you smile. It's probably one of my favorite things about you, and honestly, whenever I get to see it, it makes my day a little brighter.
+
+If you get what I mean, it's just super attractive.
+
+At first, I only thought of you as someone I'd call a "happy crush." Someone who could give me a little distraction, something to look forward to, and perhaps someone I'd be temporarily fascinated with. I was just genuinely amazed by you, especially during LINANG. The way I admired how you did things was something I couldn't really put into words.
+
+But somewhere along the way, I started seeing you as more than just a happy crush. You became someone I genuinely looked up to. Someone I wanted to be like. I found myself thinking that I wanted to become the kind of person you are, or at least someone who possesses the qualities I admire in you. You made me realize that there's still so much room for me to grow, so much more to learn, and so many things I could improve about myself.
+
+At the same time, I also found myself wanting to get to know you more. And honestly, I want to know your language. Not just the way you speak or articulate your thoughts, but the language of your heart. I want to know the little things about you, even the things you might consider insignificant. What are the things that put a smile on your face? What makes you genuinely happy? What bothers you? What are the things that make your day better, and what are the things that make it a little harder?
+
+Honestly, I'd also like to know how you receive and give love. What makes you feel appreciated? How do you express affection? What makes you feel understood? I want to learn those things, not because I feel like I have to, but because I genuinely want to. I want to pay attention to you, to understand you, and to appreciate the parts of you that not everyone gets to see. I don't just want to know the things that make you admirable from afar; I'd like to know the little things that make you, you.
+
+But I never really saw us getting that far, so I just kept you as my little happy crush. Someone who gave me a little thrill in my everyday life, someone I could look forward to seeing, and someone who unknowingly motivated me to become a better version of myself.
+
+And not gonna lie, you had quite a big impact on me. I've learned so many things and gained insights I probably wouldn't have come across if it weren't for you. You became one of those people who made me realize things about myself without even knowing it.
+
+Then, as time went by, I started seeing you more often. And by often, I mean OFTEN. Literally, almost every time. HAHAHAHA. It's actually funny how frequently we get to cross paths, but at the same time, I can't deny that whenever I see you, my mood somehow brightens up. It's like a little highlight in my day.
+
+And there's actually something I find funny about myself. Whenever I'm in a crowd, I somehow couldn't help but look for you. I'd unconsciously scan the room, glance around, and try to see if you're somewhere nearby. And the funny thing is, I rarely fail to do so. HAHAHAHA. It's like my eyes have developed this little habit of searching for you without me even realizing it. You probably never noticed, and I doubt you'd ever think that someone was quietly looking for you in a room full of people. But there I was, occasionally catching a glimpse of you, admiring you without you even knowing, and somehow finding a little happiness in something as simple as seeing you around. I guess that's one of the things about having a crush from afar. You find yourself looking forward to the smallest moments, even when the other person has absolutely no idea.
+
+And I guess that's when things started to get a little out of hand. I never expected that this little admiration would eventually turn into genuine feelings. I thought it would remain as it was, just a happy crush, but here we are. I honestly never had these kinds of feelings for someone before. Ang lakas ng tama mo sa akin, and I genuinely don't know why or how. HAHAHAHA TwT.
+
+I should not get too comfy now. I don't want to take too much of your time by making this letter unnecessarily long, so I'll skip a few things and get straight to what I really wanted to say.
+
+I like you, Louise. And I guess putting these feelings into words is my way of finally letting them out after keeping them to myself for quite some time.
+
+I wanted to confess now because I probably won't be seeing you for quite a while. Maybe this could be the beginning of me slowly moving on from you, knowing that I've finally said what I've been wanting to say all this time. Orrrrrrrrrrrrrrrr maybe the beginning of something more (>->). JUST KIDDINGGGG. HAHAHAHA.
+
+But seriously, there's no pressure at all. I don't expect you to feel the same way, nor do I want you to feel obligated to give me a certain response. Whatever your decision may be, I will respect it. I genuinely want you to choose whatever you think is best for yourself, and I'll always wish you nothing but the best.
+
+Lastly, thank you. Thank you for the growth, development, and improvement you've unknowingly inspired in me these past few weeks. Thank you for making me experience something I've never really felt before. And thank you for simply being someone who, without even realizing it, made an ordinary part of my everyday life a little more meaningful.
+
+Advanced Merry Christmas and Happy New Year, Louise!!! I hope life treats you kindly, and I wish you nothing but happiness, success, and all the good things you deserve.
+
+Thank you so muchhh!</script>
+<script>
+const $ = id => document.getElementById(id);
+const paras = ["Dear Louise,", ...$("text").textContent.split("\n\n"), "From your secret admirer."];
+const heart = $("heart"), card = $("card"), root = document.documentElement;
+const calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
+let timer, follow, rest;
+
+function type(i = 0, n = 0) {
+  if (i === paras.length) return;
+  if (n === 0) {
+    const el = document.createElement(i ? "p" : "h1");
+    if (i === paras.length - 1) el.className = "sign";
+    else if (paras[i].startsWith("I liked")) el.className = "liked";
+    card.insertBefore(el, heart);
+  }
+  const el = heart.previousElementSibling, t = paras[i];
+  el.textContent = t.slice(0, ++n);
+  if (follow && heart.getBoundingClientRect().bottom > innerHeight) scrollBy(0, 40);
+  if (n < t.length) timer = setTimeout(type, ".!?".includes(t[n-1]) ? 300 : 38, i, n);
+  else timer = setTimeout(type, 500, i + 1, 0);
+}
+function showAll() {
+  clearTimeout(timer);
+  if (!card.querySelector("h1")) type();
+  clearTimeout(timer);
+  let i = card.children.length - 2;
+  card.children[i].textContent = paras[i];
+  while (++i < paras.length) { type(i, 0); clearTimeout(timer); heart.previousElementSibling.textContent = paras[i]; }
+}
+
+heart.onclick = () => {
+  clearTimeout(timer); clearTimeout(rest);
+  const a = heart.getBoundingClientRect();
+  const open = root.classList.toggle("open");
+  card.querySelectorAll("h1,p").forEach(e => e.remove());
+  (open ? card : $("start")).append(heart);
+  scrollTo(0, 0);
+  const b = heart.getBoundingClientRect();
+  follow = !calm;
+  if (open) rest = setTimeout(type, calm ? 0 : 2000);
+  if (calm) { if (open) { clearTimeout(rest); showAll(); } return; }
+  const lift = open ? innerHeight : 0;
+  heart.animate([{transform:`translate(${a.x - b.x}px,${a.y - b.y - lift}px)`},{transform:"none"}],
+    {duration:2000, easing:"ease"});
+};
+// scrolling by hand stops the page from following the typing
+["wheel","touchmove"].forEach(e => addEventListener(e, () => follow = false, {passive:true}));
+$("skip").onclick = () => { clearTimeout(rest); follow = false; showAll(); };
+</script>
+</body>
+</html>
